@@ -1,0 +1,44 @@
+{
+ "m4raw_T1_mass": {
+  "contrast": [
+   0.12,
+   0.45
+  ],
+  "radius_mm": [
+   2.5,
+   6
+  ]
+ },
+ "cc359_mass": {
+  "contrast": [
+   0.12,
+   0.45
+  ],
+  "radius_mm": [
+   2.5,
+   6
+  ]
+ },
+ "cc359_susc": {
+  "signal_loss": [
+   0.2,
+   0.6
+  ]
+ },
+ "m4raw_GRE_susc": {
+  "signal_loss": [
+   0.3,
+   0.78
+  ],
+  "radius_mm": [
+   2.5,
+   6
+  ]
+ },
+ "cc359_bvc": {
+  "dchi_ppm": [
+   0.3,
+   1.0
+  ]
+ }
+}

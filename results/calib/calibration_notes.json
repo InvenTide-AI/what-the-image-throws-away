@@ -1,0 +1,13 @@
+{
+ "_note": "chosen 2026-11-04 from calib4/calib5; reference arm I-mag (mass, susc) / I-cplx (bvc); target test AUROC 0.80-0.85 at R1 n0",
+ "reference_test_auroc": {
+  "m4raw_T1_mass": 0.848,
+  "cc359_mass": 0.825,
+  "cc359_susc": 0.838,
+  "m4raw_GRE_susc": "interpolated between 0.724 (0.2-0.6) and 0.911 (0.4-0.95)",
+  "cc359_bvc": 0.97
+ },
+ "excluded": {
+  "m4raw_GRE_bvc": "I-cplx at chance for 0.3-4 ppm, radius up to 6 mm (0.3 T, 5 mm slices); observer study only"
+ }
+}

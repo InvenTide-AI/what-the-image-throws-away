@@ -1,0 +1,5 @@
+#!/bin/bash
+# Run Python with the repository code on the path.
+export PYTHONNOUSERSITE=1
+export PYTHONPATH="$(dirname "$0")/code${PYTHONPATH:+:$PYTHONPATH}"
+exec python "$@"

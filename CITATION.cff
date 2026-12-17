@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this code or the released results, please cite the accompanying article."
+title: "What the image throws away: raw scanner data hold diagnostic information that clinical images lose (code and results)"
+authors:
+  - family-names: Chatterjee
+    given-names: Ayan
+    affiliation: "Indian Institute of Technology Bhubaneswar, India"
+  - family-names: Mukherjee
+    given-names: Amitava
+    affiliation: "Birla Institute of Technology and Science, Pilani - Dubai Campus, United Arab Emirates"
+license: MIT
+version: 1.0.0
+date-released: 2026-12-17
+repository-code: "https://github.com/InvenTide-AI/what-the-image-throws-away"
